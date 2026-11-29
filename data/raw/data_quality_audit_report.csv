@@ -1,0 +1,24 @@
+check,status,details
+Unique product IDs,PASS,Rows=6
+Unique sale IDs,PASS,Rows=576
+Unique unit IDs,PASS,Rows=41390
+Unique failure unit IDs,PASS,Rows=1230
+Unique claim IDs,PASS,Rows=934
+Unique unit IDs in claims,PASS,Rows=934
+Sales product IDs exist in product master,PASS,
+Unit product IDs exist in product master,PASS,
+Units link to valid sales,PASS,
+Failure units exist in unit registry,PASS,
+Claim units exist in failure events,PASS,
+Sales quantity matches unit registry,PASS,Mismatches=0
+Installation date not before shipment,PASS,
+Failure date not before installation,PASS,
+Claim date not before failure date,PASS,
+Resolution date not before claim date,PASS,
+Sales quantities positive,PASS,
+Warranty costs non-negative,PASS,
+Claim status values valid,PASS,
+Failure mode values present,PASS,
+Required sales fields complete,PASS,
+Required unit fields complete,PASS,
+Required claim fields complete,PASS,

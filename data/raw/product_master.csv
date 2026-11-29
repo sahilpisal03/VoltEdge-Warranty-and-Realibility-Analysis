@@ -1,0 +1,7 @@
+product_id,product_model,product_family,rated_current_A,rated_voltage_V,breaking_capacity_kA,warranty_months
+VE-MCB-016,MCB-16,MCB,16,230,6,24
+VE-MCB-032,MCB-32,MCB,32,230,6,24
+VE-MCB-063,MCB-63,MCB,63,230,6,24
+VE-MCCB-100,MCCB-100,MCCB,100,415,25,36
+VE-MCCB-250,MCCB-250,MCCB,250,415,36,36
+VE-MCCB-400,MCCB-400,MCCB,400,415,50,36

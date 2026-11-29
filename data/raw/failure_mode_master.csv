@@ -1,0 +1,7 @@
+failure_mode_id,failure_mode,component,failure_effect,potential_cause,severity,occurrence,detection,RPN,RPN_Rank
+FM001,Contact overheating,Electrical contacts,Thermal damage,High contact resistance,9,5,7,315,1
+FM003,Failure to trip,Trip mechanism,Protection not provided,Trip mechanism malfunction,10,3,8,240,2
+FM006,Terminal connection problem,Terminal assembly,Intermittent connection,Improper connection,8,5,6,240,2
+FM004,Insulation degradation,Insulation system,Electrical isolation compromised,Material degradation,9,4,6,216,3
+FM005,Mechanical failure,Operating mechanism,Switching unavailable,Mechanical wear,7,5,5,175,4
+FM002,Nuisance tripping,Trip mechanism,Unwanted power interruption,Incorrect trip characteristics,6,6,4,144,5
